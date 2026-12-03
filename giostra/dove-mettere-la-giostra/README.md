@@ -3,7 +3,7 @@
 Pagina unica (HTML, nessuna libreria) per decidere dove montare la Giostra delle Meraviglie.
 
 - Artefatto: https://claude.ai/artifact/XpcWDhsSkmKfUuRDk4kig8
-- `index.html`: versione in uso.
+- `index.html`: versione in uso (3/12: versione per il tecnico, logo Piri Studio, mappa a tutto schermo, pannello produttori).
 - `versioni/`: copie datate delle versioni precedenti.
 - `fonti/michelerio-cad-25ppm.png`: CAD della pavimentazione del Michelerio (dal sito indisciplinato.it/liceo-artistico), 25 px per metro. Estensione in metri: x −8,4 → 42,6; y −3,5 → 45,5. Cortile al filo interno dei muri: 37,43 × 41,25 m.
 
